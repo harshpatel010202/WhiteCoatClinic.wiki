@@ -1,4 +1,4 @@
-# EMR Platform Update Plan <br>
-Request For Proposal 
+# EMR Platform Update Plan 
+Request For Proposal <br>
 Version 1.0 
 
