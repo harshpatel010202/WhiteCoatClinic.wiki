@@ -4,10 +4,10 @@
 ### Group Number: 9
 
 ### Group Members:
-Abraham Rostampoor
-Omar Attia
-Harsh Patel
-Valeriya Savchenko
-Katelyn Dhami
+Abraham Rostampoor <br>
+Omar Attia <br>
+Harsh Patel <br>
+Valeriya Savchenko <br>
+Katelyn Dhami <br>
 
 ## Project 1: Electronic Health Record (EHR)
