@@ -23,3 +23,17 @@ following features being the most critical: <br>
 ● The system has an unexploited high potential for automation. <br>
 ● The system lacks efficiency in some aspects like speed and redundant functionalities. <br>
 The new system has to prioritize both the UI visual appeal and performance.
+
+## 2.0 Project Objectives
+This project focuses on improving the patient experience through the development of an online portal. The portal aims
+to create new patient profiles, enhance the login user interface, and automate health record information. The
+functionalities to be added or enhanced will include:<br>
+● Creating new patient profiles.<br>
+● Enhance the Login page UI.<br>
+● Automated health record info updating.<br>
+● Displaying upcoming tests/appointments.<br>
+● Listing Schedule appointments.<br>
+● Displaying prescriptions information and highlighting potential conflicts.<br>
+● Supporting side notes functionalities.<br>
+● Listing medical and family history.<br>
+● Enhancing the patient health report functionality to support different formats for exporting.<br>
