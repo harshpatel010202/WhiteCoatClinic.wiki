@@ -17,3 +17,4 @@
 ## Project 1: Electronic Health Record (EHR)
 
 - [ ] [Request for Proposal (RFP)](https://github.com/valwuzhere/SENG371_WCC/wiki/Request-for-Proposal-(RFP))
+- [ ] [Requirement Document (RD)](https://github.com/valwuzhere/SENG371_WCC/wiki/Requirement-Document)
