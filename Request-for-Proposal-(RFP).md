@@ -113,9 +113,18 @@ Administrator - Harsh Patel<br>
 Senior Registered Nurse - Katelyn Dhami<br><br>
 Abraham Rostampoor - mrostampoor@uvic.ca<br>
 Omar Attia - omarattia@uvic.ca<br>
-Valeriya Savchenko - svalery6@gmail.comv
+Valeriya Savchenko - svalery6@gmail.comv<br>
 Harsh Patel - pharshb1781@gmail.com<br>
 Katelyn Dhami - katelyndhami@uvic.ca<br>
+
+## 9.0 Glossary of terms
+| Term | Definition |
+| ---- | ---------- |
+| EMR | Electronic Medical Records |
+| Cumulative Patient Profile | An overview of important information about a patient,
+including essential parts of their medical history. Meant
+to give a quick summary of the patient’s overall
+health.|
 
       
  
