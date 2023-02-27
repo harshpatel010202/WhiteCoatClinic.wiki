@@ -16,5 +16,7 @@
 
 ## Project 1: Electronic Health Record (EHR)
 
+### Assignment 1 - Project Documents 1.0
 - [ ] [Request for Proposal (RFP)](https://github.com/valwuzhere/SENG371_WCC/wiki/Request-for-Proposal-(RFP))
 - [ ] [Requirement Document (RD)](https://github.com/valwuzhere/SENG371_WCC/wiki/Requirement-Document)
+- [ ] [Software Self-Adaptation](https://github.com/valwuzhere/SENG371_WCC/wiki/Software-Self-Adaptation)
