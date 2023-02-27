@@ -18,8 +18,8 @@
 ## 1.0 Product Overview
 A number of improvements need to be made to our current electronic medical record (EMR) system, with the
 following features being the most critical: <br>
-● The current user interface displays a large number of components on the screen. 
-● An excessive number of colours overwhelms the user visually.
-● The system has an unexploited high potential for automation.
-● The system lacks efficiency in some aspects like speed and redundant functionalities.
+● The current user interface displays a large number of components on the screen. <br>
+● An excessive number of colours overwhelms the user visually. <br>
+● The system has an unexploited high potential for automation. <br>
+● The system lacks efficiency in some aspects like speed and redundant functionalities. <br>
 The new system has to prioritize both the UI visual appeal and performance.
