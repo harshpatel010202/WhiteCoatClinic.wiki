@@ -27,7 +27,7 @@ The new system has to prioritize both the UI visual appeal and performance.
 ## 2.0 Project Objectives
 This project focuses on improving the patient experience through the development of an online portal. The portal aims
 to create new patient profiles, enhance the login user interface, and automate health record information. The
-functionalities to be added or enhanced will include:<br>
+functionalities to be added or enhanced will include:<br><br>
 ● Creating new patient profiles.<br>
 ● Enhance the Login page UI.<br>
 ● Automated health record info updating.<br>
