@@ -68,3 +68,18 @@ Additionally, patients will have access to view their health reports, including 
 In addition, doctors will utilize the EMR system to promptly revise prescriptions and document crucial interactions with patients.<br><br>
 Similarly, laboratories will employ the EMR system to swiftly update lab reports and meticulously document the complete medical health history of patients, including their family medical history. <br><br>
 Likewise, pharmacies will take advantage of the EMR system to fulfill medication orders for patients based on the prescriptions provided by doctors.
+
+## 5.0 Known interaction with systems within or outside the client organization
+
+Although medical clinics stand independently from other medical facilities, the
+information about the users is shared among the other health-oriented facilities. When
+patients visit a doctor at a clinic, the doctor will look at their chart which may have
+any current or old prescriptions, any lab test information, and past hospital visit
+information. In order for the doctor to give the most informed consult, these pieces of
+information are needed.<br><br>
+If the system integrates with pharmacies, laboratories, and hospitals using the
+patient’s unique identifier, their PHN, the information that they contain about every
+patient can be automatically shared and updated within the EMR system even if the
+other three systems may be completely separate. In order to make the process easier
+for every person at the end of all of these four systems, the ideal approach would be
+to have them all integrated with each other or at least just the EMR system.
