@@ -78,8 +78,44 @@ any current or old prescriptions, any lab test information, and past hospital vi
 information. In order for the doctor to give the most informed consult, these pieces of
 information are needed.<br><br>
 If the system integrates with pharmacies, laboratories, and hospitals using the
-patient’s unique identifier, their PHN, the information that they contain about every
-patient can be automatically shared and updated within the EMR system even if the
+patient’s unique identifier, their PHN, and the information that they contain about every
+the patient can be automatically shared and updated within the EMR system even if the
 other three systems may be completely separate. In order to make the process easier
 for every person at the end of all of these four systems, the ideal approach would be
 to have them all integrated with each other or at least just the EMR system.
+
+## 6.0 Known constraints to development
+1. Patient privacy and data security: Ensuring the system meets all current privacy and security
+regulations for electronic health records, like HIPAA and HITECH, is a priority.<br>
+2. Cross-browser compatibility: The application must support multiple browsers, such as Chrome,
+Firefox, and Safari.<br>
+3. Scalability: The application must be scalable to handle increasing numbers of users and data.<br>
+4. Accessibility: The application must be accessible to all users, including those with disabilities.<br>
+5. Usability: The application must be intuitive, easy to use, and provide a positive user experience.<br>
+
+## 7.0 Project Schedule
+The following section describes the project schedule. The project schedule is not complete because some
+milestones and class requirements have not been released yet.<br><br>
+
+| ID | Task Name | Start Date | End Date | Duration | Assigned To | Percent Complete |
+| -- | --------- | ---------- | -------- | -------- | ----------- | ---------------- |
+| 1 | Release RFP | 2023-01-20 | 2023-01-27 | 7 days | White Coat Clinic | 100% |
+| 2 | RD 1.0 | 2023-01-27 | 2023-02-05 | 7 days | Dev Team | 0% |
+| 3 | Architecture | 2023-01-27 | 2023-02-05 | 7 days | Dev Team | 0% |
+| 4 | UI Mockups | 2023-01-27 | 2023-02-05 | 7 days | Dev Team | 0% |
+
+## 8.0 Project team
+Roles (basically what roles would be at a medical clinic?):<br>
+IT Lead - Abraham Rostampoor<br>
+Director - Omar Attia<br>
+Chief of Staff - Valeriya Savchenko<br>
+Administrator - Harsh Patel<br>
+Senior Registered Nurse - Katelyn Dhami<br><br>
+Abraham Rostampoor - mrostampoor@uvic.ca<br>
+Omar Attia - omarattia@uvic.ca<br>
+Valeriya Savchenko - svalery6@gmail.comv
+Harsh Patel - pharshb1781@gmail.com<br>
+Katelyn Dhami - katelyndhami@uvic.ca<br>
+
+      
+ 
