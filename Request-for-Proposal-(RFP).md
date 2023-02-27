@@ -37,3 +37,21 @@ functionalities to be added or enhanced will include:<br><br>
 ● Supporting side notes functionalities.<br>
 ● Listing medical and family history.<br>
 ● Enhancing the patient health report functionality to support different formats for exporting.<br>
+
+## 3.0 Current System(s)
+OSCAR is the current EMR system that White Coat Clinic (WWC) uses. OSCAR is a Java Web application
+first developed in 2001 for academic care clinics, and has since expanded into a widely used application
+within the healthcare industry.<br><br>
+OSCAR provides the following functionalities to WCC:<br>
+● Cumulative Patient Profile (CPP)<br>
+● Patient history<br>
+● Progress notes<br>
+● Forms<br>
+● Documents<br>
+● Consultations<br><br>
+However, OSCAR also has the following known issues:<br>
+● Cluttered, difficult-to-read interface<br>
+● Buttons that don’t work or don’t carry out the intended action<br>
+● Limited cloud functionality<br><br>
+While OSCAR provides all functionalities required by WCC to operate, it is quickly becoming outdated and<br>\
+unusable, which may endanger patient care.<br>
