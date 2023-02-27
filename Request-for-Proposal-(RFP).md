@@ -121,10 +121,7 @@ Katelyn Dhami - katelyndhami@uvic.ca<br>
 | Term | Definition |
 | ---- | ---------- |
 | EMR | Electronic Medical Records |
-| Cumulative Patient Profile | An overview of important information about a patient,
-including essential parts of their medical history. Meant
-to give a quick summary of the patient’s overall
-health.|
+| Cumulative Patient Profile | An overview of important information about a patient, including essential parts of their medical history. Meant to give a quick summary of the patient’s overall health.|
 
       
  
