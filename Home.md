@@ -8,11 +8,11 @@
 
 | Role               | Name   | Email   |
 | ------------------ | ------ | ------- |
-| Developer | Abraham Rostampoor | mrostampoor@uvic.ca |
-| Developer | Omar Attia | |
-| Developer | Harsh Patel |  |
-| Developer | Valeriya Savchenko |  |
-| Developer | Katelyn Dhami |  |
+| Developer | Abraham Rostampoor | [mrostampoor@uvic.ca](mailto:mrostampoor@uvic.ca) |
+| Developer | Omar Attia | [omarattia@uvic.ca](mailto:omarattia@uvic.ca) |
+| Developer | Harsh Patel | [pharshb1781@gmail.com](mailto:pharshb1781@gmail.com) |
+| Developer | Valeriya Savchenko | [svalery6@gmail.comv](mailto:svalery6@gmail.comv) |
+| Developer | Katelyn Dhami | [katelyndhami@uvic.ca](mailto:katelyndhami@uvic.ca) |
 
 ## Project 1: Electronic Health Record (EHR)
 
