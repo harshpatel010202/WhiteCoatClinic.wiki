@@ -53,5 +53,5 @@ However, OSCAR also has the following known issues:<br>
 ● Cluttered, difficult-to-read interface<br>
 ● Buttons that don’t work or don’t carry out the intended action<br>
 ● Limited cloud functionality<br><br>
-While OSCAR provides all functionalities required by WCC to operate, it is quickly becoming outdated and<br>\
+While OSCAR provides all functionalities required by WCC to operate, it is quickly becoming outdated and
 unusable, which may endanger patient care.<br>
