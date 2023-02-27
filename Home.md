@@ -20,3 +20,4 @@
 - [ ] [Request for Proposal (RFP)](https://github.com/valwuzhere/SENG371_WCC/wiki/Request-for-Proposal-(RFP))
 - [ ] [Requirement Document (RD)](https://github.com/valwuzhere/SENG371_WCC/wiki/Requirement-Document)
 - [ ] [Software Self-Adaptation](https://github.com/valwuzhere/SENG371_WCC/wiki/Software-Self-Adaptation)
+- [ ] [Architecture (Mental-Model)](https://github.com/valwuzhere/SENG371_WCC/wiki/Architecture-(Mental-Model))
