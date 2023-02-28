@@ -379,3 +379,12 @@ Finally, developers do need to make updates to the software, it should be easy t
 expand. The program should not be made up of “legacy code” that is difficult to update and ages
 quickly. This will keep development and maintenance costs low, and ensure that the program will
 last a long time and remain working properly.
+
+## 6 Other Requirements
+At this point in the project, the other requirements are not determined by our team. However, we
+may receive additional requirements as we move further.<br><br>
+**Appendix: Issues List**<br><br>
+The following is a list of pending issues that have not yet been resolved:<br>
+- Must gather other requirements
+- Must finalize the technologies being used for the software project
+- Need to gather and schedule for future project deadlines that are currently unknown
