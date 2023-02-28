@@ -324,3 +324,38 @@ When doctors and nurses update the patients' prescriptions, the EHR system will 
 directly with the third-party service to generate electronic prescriptions. In addition, when lab techs
 update the patient lab report, the service will generate electronic lab reports that could also be
 printed.
+
+## 5 Other Non-Functional Requirements
+### 5.1 Performance Requirements
+The following section describes the performance requirements for the EMR software and explains
+why these performance requirements are necessary. <br><br>
+● Global updates at least every 3 hrs - this is important because medical professionals need to
+have access to updated patient information<br>
+● Extremely low downtime - medical professionals need access to patient information around
+the clock<br>
+● Minimal lag on button clicks - the software should work as intended and not hang or lag to
+maximize time efficiency<br>
+### 5.2 Safety Requirements
+The following section describes the safety requirements for EMR software.<br>
+● Proper secure storage of patient data - cannot leak patient medical records<br>
+● Proper authentication - cannot have anyone not authorized to see patient data<br>
+● Proper backups of data - cannot risk losing medical records<br>
+● Prevent unauthorized access (Spoofing, Tampering, Repudiation)<br>
+● Prevent the loss of data, prevent Information Disclosure (preserve confidentiality) prevent
+denial of service<br>
+### 5.3 Security Requirements
+The following section describes security requirements for EMR software.<br>
+● Every piece of code pushed into production will undergo static code analysis with
+SonarCloud in order to catch vulnerabilities before they are released<br>
+● The login functionality will require multi-factor authentication via email or text
+message<br>
+● Every unsuccessful login will be logged and assessed<br>
+● Sensitive data will be in a separate database from other data such as appointment
+schedules<br>
+● Sensitive data will be encrypted in transit and the rest<br>
+● Trusted and current encryption algorithms will be used<br>
+● User profiles ensure access control<br>
+● Servers will be set up in Canada<br>
+● The application will undergo pentesting from a third party every 6 months in order to
+ensure vulnerabilities are known<br>
+● Internal pentesting will occur every month using OWASP ZAP [1]<br>
