@@ -105,24 +105,24 @@ remains top-notch. <br>
 [4] https://www.thebody.com/article/understanding-lab-results-7 <br>
 
 ### 1.5 Overview
-**Section 2.0: The Overall Description overview:** This section provides an overview of the product
+**Section 2.0: The Overall Description overview:** <br> This section provides an overview of the product
 perspective of the White Coat Clinic's improved EHR web application. It includes the context and
 origin of the product as a replacement for an existing system, the main and new features that
 distinguish it from similar applications, the user classes and characteristics, the operating
 environment, design and implementation constraints, and assumptions and dependencies.
-Section 3.0: The System Features overview: This section outlines the functional requirements of
+**Section 3.0: The System Features overview:**<br> This section outlines the functional requirements of
 the EHR web application, covering four areas: Appointment Management, User Identity
 Validation, Patient Profile, and Ordering Lab Test Portal. It provides a comprehensive overview of
 the features and capabilities available in the application.
-Section 4.0: The External Interface Requirements overview: This section defines the
+**Section 4.0: The External Interface Requirements overview:**<br> This section defines the
 requirements for the user interface, hardware interface, software interface, and communication
 interfaces. It outlines the requirements for each interface and how they interact with the EHR
 system.
-Section 5.0: Other Non-Functional Requirements overview: This section defines the
+**Section 5.0: Other Non-Functional Requirements overview:**<br> This section defines the
 non-functional requirements of the system, including performance requirements, safety
 requirements, security requirements, and software quality attributes. It provides an overview of the
 non-functional requirements that must be met to ensure the system is secure and performs as
 expected.
-Appendix: Section 6.0: Appendix: This section includes a list of requirements that have yet to be
+**Appendix: Section 6.0: Appendix:**<br> This section includes a list of requirements that have yet to be
 defined, as well as requirements that have been deleted. It provides a detailed description of each
 requirement and any related user information.
