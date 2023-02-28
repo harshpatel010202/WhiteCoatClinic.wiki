@@ -105,7 +105,7 @@ remains top-notch. <br>
 [4] https://www.thebody.com/article/understanding-lab-results-7 <br>
 
 ### 1.5 Overview
-** Section 2.0: The Overall Description overview: ** This section provides an overview of the product
+**Section 2.0: The Overall Description overview:** This section provides an overview of the product
 perspective of the White Coat Clinic's improved EHR web application. It includes the context and
 origin of the product as a replacement for an existing system, the main and new features that
 distinguish it from similar applications, the user classes and characteristics, the operating
