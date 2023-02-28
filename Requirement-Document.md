@@ -8,8 +8,7 @@
 
 2 Overall Description <br> 
 
-***
-2.1 Product Perspective<br>
+> 2.1 Product Perspective<br>
 2.2 Product Features <br>
 2.3 User Classes and Characteristics <br>
 2.3.1 Ultimate Access <br>
@@ -17,9 +16,11 @@
 2.4 Operating Environment <br>
 2.5 Design and Implementation Constraints <br>
 2.6 Assumptions and dependencies <br>
+
 3 System Features <br>
-3.1 Appointment Management <br>
-3.1.1 Description and Priority <br>
+
+> 3.1 Appointment Management <br>
+> 3.1.1 Description and Priority <br>
 3.1.2 Functional Requirements <br>
 REQ-3.1.2.1: Appropriate users (doctors, nurses, MOAs) shall create appointments from
 the Schedule page <br>
@@ -32,6 +33,7 @@ the Schedule page <br>
 3.4 Ordering Lab Tests Portal <br>
 3.4.1 Functional Requirements <br>
 3.4.2 Functional Requirements <br>
+
 4 External Interface Requirements<br>
 4.1 User Interfaces <br>
 4.2 Hardware Interfaces <br>
@@ -44,4 +46,3 @@ the Schedule page <br>
 5.4 Software Quality Attributes <br>
 6 Other Requirements <br>
 Appendix: Issues List <br>
-***
