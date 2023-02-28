@@ -1,6 +1,6 @@
 ## Table of Contents
-*Tabspace* 1 Introduction <br>
-1.1 Purpose <br>
+1 Introduction <br>
+<t> 1.1 Purpose <br>
 1.2 Project Scope <br>
 1.3 Glossary of Terms <br>
 1.4 References <br>
