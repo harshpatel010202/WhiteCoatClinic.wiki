@@ -226,3 +226,16 @@ application.<br>
 ● The project has a dependency on the user interface being intuitive and easy to use.<br>
 ● The project has a dependency on the application being compatible with other third-party
 systems and applications.<br>
+
+## 3 System Features
+### 3.1 Appointment Management
+#### 3.1.1 Description and Priority
+This feature will allow medical assistants and/or doctors to be able to schedule appointments with patients.
+This is of high priority as this is vital to the management of a clinic or hospital.
+#### 3.1.2 Functional Requirements
+REQ-3.1.2.1: Appropriate users (doctors, nurses, MOAs) shall create appointments from the Schedule page<br><br>
+REQ-3.1.2.2: Appropriate users (doctors, nurses, MOAs) shall edit appointments from the Schedule page<br><br>
+REQ-3.1.2.3: Appropriate users (doctors, nurses, MOAs) shall delete appointments from the Schedule page<br><br>
+REQ-3.1.2.4: Appropriate users (doctors, nurses, MOAs, care aids) shall search for appointments by PHN from the Schedule page<br><br>
+REQ-3.1.2.5: Appropriate users (doctors, nurses, MOAs) shall search for appointments by patient name from the Schedule page<br><br>
+REQ-3.1.2.6: Appropriate users (doctors, nurses, MOAs) shall add notes to appointments<br><br>
