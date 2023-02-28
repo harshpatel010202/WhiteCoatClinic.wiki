@@ -176,11 +176,11 @@ results to the system.<br>
 include a server and a set of client machines. The server should be able to handle multiple
 concurrent users and should be equipped with an adequate amount of RAM and storage
 capacity, as well as an efficient processor. For the client machines, a range of devices should
-be supported, such as desktop computers, laptops, tablets and mobile phones.
+be supported, such as desktop computers, laptops, tablets and mobile phones.<br><br>
 **Operating System and Versions:**<br><br> The server should run a Linux operating system, such as
 Debian and Ubuntu, in order to ensure high performance and stability. The client machines
 should be able to support the latest versions of Windows, MacOS, iOS and Android operating
-systems.<br><<br>
+systems.<br><br>
 **Software Components and Applications:**<br><br> The EHR system should be built on a web-based
 platform, such as Apache or Nginx, and should be written in a programming language such as
 Python, Node.js, or Java. The system should also include a database, such as MySQL,
