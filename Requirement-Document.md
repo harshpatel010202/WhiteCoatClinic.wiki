@@ -239,3 +239,46 @@ REQ-3.1.2.3: Appropriate users (doctors, nurses, MOAs) shall delete appointments
 REQ-3.1.2.4: Appropriate users (doctors, nurses, MOAs, care aids) shall search for appointments by PHN from the Schedule page<br><br>
 REQ-3.1.2.5: Appropriate users (doctors, nurses, MOAs) shall search for appointments by patient name from the Schedule page<br><br>
 REQ-3.1.2.6: Appropriate users (doctors, nurses, MOAs) shall add notes to appointments<br><br>
+
+### 3.2 User Identity Validation
+#### 3.2.1 Description and Priority
+The task of validating user identity is one of the highest priorities for the White Coat Clinic EHR
+system. This task should employ a secure logging-in method, such as tokens, two-factor
+authentication, or biometric authentication. This method should be easy to use and understand and
+should provide a secure layer of protection for the patient data stored in the system. Furthermore,
+the system should be designed with an additional layer of security, such as user access
+management, to ensure that only authorized users can access the system.
+#### 3.2.2 Functional Requirements
+REQ-3.2.2.1 Log In (Tokens): The system should provide users with a secure login method that
+utilizes tokens for authentication. The token should be unique for each user and consist of a
+combination of letters and numbers that are randomly generated. The token should be valid for a
+period of time, after which it should expire and require the user to generate a new token to access
+the system.<br><br>
+REQ-3.2.2.2 Auto Log Out: The system should provide users with an auto-log-out option after 60
+minutes of inactivity. This feature should be enabled by default and provide users with the ability to
+disable it if desired. Additionally, the system should provide users with the ability to manually log
+out of the system at any time.<br><br>
+REQ-3.2.2.3 Two-Factor Authentication: The system shall provide two-factor authentication for
+user logins. This shall include the use of a username and password combination with a unique
+one-time code sent to a user's registered email address or mobile device.<br><br>
+REQ-3.2.2.4 Biometric Authentication: The system shall provide the option of biometric
+authentication for user logins. This shall include the use of fingerprint and/or facial recognition.<br><br>
+REQ-3.2.2.5 User Access Management: The system shall provide user access management to
+ensure that only authorized users can access the system. This shall include the ability to set user
+permissions and roles.<br><br>
+
+### 3.3 Patient Profile
+#### 3.3.1 Description and Priority
+The profiles cover basic information besides the medical history of the patient. The task of a high
+priority.
+#### 3.3.2 Functional Requirements
+REQ-3.3.2.1 Patients Basic Information and Contact: The system has to support basic profile
+information about the patient like the name, contact options, address and how long have they been
+going to the clinic.<br><br>
+REQ-3.3.2.2 Medical History: The profile should cover past appointments in addition to medical
+history. That includes past prescriptions, blood, organ donations and surgeries.<br><br>
+REQ-3.3.2.3 Looking Up and Adding New Appointments: The system gives the users with the
+right credentials to add new appointments to the patient's schedule.<br><br>
+REQ-3.2.2.6 Password Protection: The system shall provide a secure password protection system
+to ensure that user passwords remain confidential. This shall include the use of strong encryption
+and the ability to reset passwords.<br><br>
