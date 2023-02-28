@@ -1,15 +1,20 @@
 ## Table of Contents
-1 Introduction <br>
-1.1 Purpose <br>
-1.2 Project Scope <br>
-1.3 Glossary of Terms <br>
-1.4 References <br>
-1.5 Overview <br>
+1 Introduction 4
+
+		1.1 Purpose 
+
+		1.2 Project Scope 
+
+		1.3 Glossary of Terms 
+
+		1.4 References 
+
+		1.5 Overview
 
 2 Overall Description <br> 
 
-  2.1 Product Perspective<br>
-  2.2 Product Features <br>
+2.1 Product Perspective<br>
+2.2 Product Features <br>
 2.3 User Classes and Characteristics <br>
 2.3.1 Ultimate Access <br>
 2.3.2 Partial Access <br>
