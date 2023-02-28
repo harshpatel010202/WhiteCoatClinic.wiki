@@ -163,3 +163,28 @@ The first and most important is the Ultimate Access class. This class will have 
 functionalities as they are entrusted with providing full care to the patients and need all of the
 available information on the system in order to be able to offer the best service. The users within
 this class will be clinic and hospital doctors and nurses.<br>
+
+### 2.3.2 Partial Access
+This user class is not granted as much access because they only need specific kinds of
+information. Medical Office Assistants will be granted access to the appointment scheduling
+module and basic appointment information (no details). Care aids will be granted access to view
+prescriptions and medical condition information. Lab Technicians will be allowed to upload test
+results to the system.<br>
+
+## 2.4 Operating Environment
+**Hardware Platform:**<br><br> The hardware platform of the White Coat Clinic EHR system should
+include a server and a set of client machines. The server should be able to handle multiple
+concurrent users and should be equipped with an adequate amount of RAM and storage
+capacity, as well as an efficient processor. For the client machines, a range of devices should
+be supported, such as desktop computers, laptops, tablets and mobile phones.
+**Operating System and Versions:**<br><br> The server should run a Linux operating system, such as
+Debian and Ubuntu, in order to ensure high performance and stability. The client machines
+should be able to support the latest versions of Windows, MacOS, iOS and Android operating
+systems.<br><<br>
+**Software Components and Applications:**<br><br> The EHR system should be built on a web-based
+platform, such as Apache or Nginx, and should be written in a programming language such as
+Python, Node.js, or Java. The system should also include a database, such as MySQL,
+MongoDB, or PostgreSQL, to store patient and administrative data. Additionally, the system
+should be able to communicate with other applications, such as lab tests, prescription and
+appointment systems. The system should also be able to integrate with popular healthcare
+tools, such as e-pres.<br><br>
