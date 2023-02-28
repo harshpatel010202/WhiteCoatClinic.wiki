@@ -60,3 +60,8 @@ REQ-3.1.2.1: Appropriate users (doctors, nurses, MOAs) shall create appointments
 
 6 Other Requirements <br>
 Appendix: Issues List <br>
+
+## Revision History
+| Name | Date | Reason for Changes | Version | 
+| ---- | ---- | ------------------ | ------- |
+| RD 1.0 | Feb. 10, 2023 | Initial | version 1 |
