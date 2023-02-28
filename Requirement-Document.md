@@ -1,5 +1,5 @@
 ## Table of Contents
-1 Introduction 4
+1 Introduction 
 
 		1.1 Purpose 
 
@@ -13,14 +13,14 @@
 
 2 Overall Description <br> 
 
-2.1 Product Perspective<br>
-2.2 Product Features <br>
-2.3 User Classes and Characteristics <br>
-2.3.1 Ultimate Access <br>
-2.3.2 Partial Access <br>
-2.4 Operating Environment <br>
-2.5 Design and Implementation Constraints <br>
-2.6 Assumptions and dependencies <br>
+		2.1 Product Perspective<br>
+		2.2 Product Features <br>
+		2.3 User Classes and Characteristics <br>
+				2.3.1 Ultimate Access <br>
+				2.3.2 Partial Access <br>
+		2.4 Operating Environment <br>
+		2.5 Design and Implementation Constraints <br>
+		2.6 Assumptions and dependencies <br>
 
 3 System Features <br>
 
