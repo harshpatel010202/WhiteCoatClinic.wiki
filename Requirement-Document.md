@@ -64,4 +64,14 @@ Appendix: Issues List <br>
 ## Revision History
 | Name | Date | Reason for Changes | Version | 
 | ---- | ---- | ------------------ | ------- |
-| RD 1.0 | Feb. 10, 2023 | Initial | version 1 |
+| RD 1.0 | Feb. 10, 2023 | Initial version | 1 |
+
+## 1 Introduction
+### 1.1 Purpose
+Medical professionals access patient records on a daily in order to provide the best service to
+the people they are taking care of. Although the majority of health services have moved on from
+paper records and files and started utilizing software systems, the system that Team Hungree
+uses, the Oscar EMR software, is not up to par. With this project, White Coat Clinic would be
+providing Team Hungree with a brand new system which they can easily navigate, trust in terms
+of reliability and information security and use to obtain relevant information from integration
+partners. These will be the three main tenets White Coat Clinic will focus on with this project. <br>
