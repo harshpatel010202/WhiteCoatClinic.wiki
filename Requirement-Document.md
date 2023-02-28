@@ -130,3 +130,11 @@ expected.
 **Appendix: Section 6.0: Appendix:**<br><br> This section includes a list of requirements that have yet to be
 defined, as well as requirements that have been deleted. It provides a detailed description of each
 requirement and any related user information.
+
+## 2 Overall Description
+### 2.1 Product Perspective
+The context and origin of the product being specified in this RD is a follow-up system to an older
+on-premise system. The older system had an overwhelming UI design with too many colours and
+element choices and outdated security measures for sensitive data. Additionally, the backend was
+less reliable and hosted on-premises. this new follow-up system is being developed to address
+these limitations and improve the overall user experience and security of the system. <br>
