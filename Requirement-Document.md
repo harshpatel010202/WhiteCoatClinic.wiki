@@ -188,3 +188,41 @@ MongoDB, or PostgreSQL, to store patient and administrative data. Additionally, 
 should be able to communicate with other applications, such as lab tests, prescription and
 appointment systems. The system should also be able to integrate with popular healthcare
 tools, such as e-pres.<br><br>
+
+## 2.5 Design and Implementation Constraints
+The development team will be limited in using technologies, tools, and databases. The team will
+also need to adhere to certain corporate policies such as following the HIPAA regulations to
+ensure the secure storage and transmission of patient data. Additionally, the team will need to
+ensure the system is compliant with the laws of Canada and any other relevant jurisdictions. The
+team will also need to ensure the system is able to be deployed on-premise and allows for the
+secure storage and transmission of patient data. This will include encrypting patient data at rest
+and in transit. The team will also be responsible for ensuring the system is able to store data in a
+secure manner and that backup data is stored in a secure server located in Canada. The team will
+also need to ensure the system is able to easily export and print forms and records for patients in a
+timely manner. Additionally, the team will need to ensure the system is able to easily update
+globally within 3 hours of new information being added. Finally, the team will need to ensure the
+system is able to quickly and easily access patient information, schedule new appointments, order
+lab tests, and update patient information accordingly. Additionally, the team will need to ensure
+the system is able to validate user identities, such as a log-in system with usernames and
+passwords.
+
+## 2.6 Assumptions and dependencies
+Assumed Factors:<br>
+● We are assuming that the application will be developed for web browsers and mobile
+devices.<br>
+● We are assuming that the application will need to be compatible with other third-party
+software and applications, such as laboratory systems, to ensure data accuracy and
+reliability.<br>
+● We are assuming that the application will be hosted on a secure server with adequate
+storage and processing power to handle the increased amount of data.<br>
+● We are assuming that the user interface will be intuitive and easy to use.<br>
+● We are assuming that the application will be able to connect to other third-party systems to
+access and/or share data.<br><br>
+
+**Dependencies:**<br>
+● The project has a dependency on third-party software components that will be used in the
+application.<br>
+● The project has a dependency on the availability of secure server hosting.<br>
+● The project has a dependency on the user interface being intuitive and easy to use.<br>
+● The project has a dependency on the application being compatible with other third-party
+systems and applications.<br>
