@@ -293,3 +293,34 @@ REQ-3.4.2.1 Sending Lab Tests requests to Third Party: The medical practitioner 
 tests from the establishment of choice among the labs connected with the system.<br><br>
 REQ-3.4.2.2 Automatically registering the test results: When the lab of choice finalizes the test
 report, the report is added to the patient history. The process has to be automated.<br><br>
+
+## 4 External Interface Requirements
+### 4.1 User Interfaces
+The initial interface of the web application for the EHR system will be a login page where users
+can insert their credentials. The intended users for the application are doctors, nurses, lab techs, and
+caretakers. Once completed, doctors and nurses will be shown a list of patients that they have
+attended and a section for each patient that consists of the patient's medical history, appointments,
+current medications, vaccination dates, and allergies. Doctors and nurses can schedule
+appointments for their patients using the schedule appointment section where date and time can be
+inserted. Likewise, lab techs will be shown a list of patients, ordered by the date of test, to update
+test results for the patients using the edit and save button. Similarly, caretakers will be shown a list
+of patients that they are caring for as well as their patients current prescriptions. In addition, there
+will exist a help section where users can access frequently asked questions by other users.
+### 4.2 Hardware Interfaces
+The EHR system will be a web application that can be accessed in any smartphone, tablet, iPad, or
+computer. All functionalities of the web application can be used using a touch input or the mouse in
+case users are using a non-touchscreen computer.
+### 4.3 Software Interfaces
+The entire web application will be connected to the database to retain the information that is being
+updated by the doctors, nurses, and lab techs. Whenever a change is made by the users in the
+patient information, the change will go through the database and update it to show the most recent
+information about the patient on the web. For example, when an appointment is booked for the
+patient on the web, the date and time of the appointment will be stored in the database as a record
+and shown back on the web. Likewise, when the test result for the patient is updated by the lab
+techs on the web, the web will communicate with the database to override the current test report
+with the most updated version and then show the result back on the web application.
+### 4.4 Communications Interfaces
+When doctors and nurses update the patients' prescriptions, the EHR system will communicate
+directly with the third-party service to generate electronic prescriptions. In addition, when lab techs
+update the patient lab report, the service will generate electronic lab reports that could also be
+printed.
