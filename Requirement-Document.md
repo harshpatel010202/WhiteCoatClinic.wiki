@@ -282,3 +282,14 @@ right credentials to add new appointments to the patient's schedule.<br><br>
 REQ-3.2.2.6 Password Protection: The system shall provide a secure password protection system
 to ensure that user passwords remain confidential. This shall include the use of strong encryption
 and the ability to reset passwords.<br><br>
+
+### 3.4 Ordering Lab Tests Portal
+#### 3.4.1 Functional Requirements
+The system has to support a smooth way for the users with the right credentials to order lab tests
+from a supported third-party establishment or from inside the clinic if possible. The task is of high
+priority.
+#### 3.4.2 Functional Requirements
+REQ-3.4.2.1 Sending Lab Tests requests to Third Party: The medical practitioner can order lab
+tests from the establishment of choice among the labs connected with the system.<br><br>
+REQ-3.4.2.2 Automatically registering the test results: When the lab of choice finalizes the test
+report, the report is added to the patient history. The process has to be automated.<br><br>
