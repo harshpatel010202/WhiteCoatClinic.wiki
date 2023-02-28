@@ -110,23 +110,23 @@ perspective of the White Coat Clinic's improved EHR web application. It includes
 origin of the product as a replacement for an existing system, the main and new features that
 distinguish it from similar applications, the user classes and characteristics, the operating
 environment, design and implementation constraints, and assumptions and dependencies.
-<br>
+<br><br>
 **Section 3.0: The System Features overview:**<br><br>This section outlines the functional requirements of
 the EHR web application, covering four areas: Appointment Management, User Identity
 Validation, Patient Profile, and Ordering Lab Test Portal. It provides a comprehensive overview of
 the features and capabilities available in the application.
-<br>
+<br><br>
 **Section 4.0: The External Interface Requirements overview:**<br><br> This section defines the
 requirements for the user interface, hardware interface, software interface, and communication
 interfaces. It outlines the requirements for each interface and how they interact with the EHR
 system.
-<br>
+<br><br>
 **Section 5.0: Other Non-Functional Requirements overview:**<br><br> This section defines the
 non-functional requirements of the system, including performance requirements, safety
 requirements, security requirements, and software quality attributes. It provides an overview of the
 non-functional requirements that must be met to ensure the system is secure and performs as
 expected.
-<br>
+<br><br>
 **Appendix: Section 6.0: Appendix:**<br><br> This section includes a list of requirements that have yet to be
 defined, as well as requirements that have been deleted. It provides a detailed description of each
 requirement and any related user information.
