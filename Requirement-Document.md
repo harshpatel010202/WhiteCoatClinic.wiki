@@ -1,6 +1,6 @@
 ## Table of Contents
 1 Introduction <br>
-> 1.1 Purpose <br>
+1.1 Purpose <br>
 1.2 Project Scope <br>
 1.3 Glossary of Terms <br>
 1.4 References <br>
@@ -8,7 +8,7 @@
 
 2 Overall Description <br> 
 
-> 2.1 Product Perspective<br>
+2.1 Product Perspective<br>
 2.2 Product Features <br>
 2.3 User Classes and Characteristics <br>
 2.3.1 Ultimate Access <br>
@@ -19,8 +19,8 @@
 
 3 System Features <br>
 
-> 3.1 Appointment Management <br>
-> 3.1.1 Description and Priority <br>
+3.1 Appointment Management <br>
+3.1.1 Description and Priority <br>
 3.1.2 Functional Requirements <br>
 REQ-3.1.2.1: Appropriate users (doctors, nurses, MOAs) shall create appointments from
 the Schedule page <br>
