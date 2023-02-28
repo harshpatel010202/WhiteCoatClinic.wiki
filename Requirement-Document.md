@@ -13,33 +13,51 @@
 
 2 Overall Description <br> 
 
-		2.1 Product Perspective<br>
-		2.2 Product Features <br>
-		2.3 User Classes and Characteristics <br>
-				2.3.1 Ultimate Access <br>
-				2.3.2 Partial Access <br>
-		2.4 Operating Environment <br>
-		2.5 Design and Implementation Constraints <br>
-		2.6 Assumptions and dependencies <br>
+		2.1 Product Perspective
+
+		2.2 Product Features 
+
+		2.3 User Classes and Characteristics 
+
+				2.3.1 Ultimate Access 
+
+				2.3.2 Partial Access 
+
+		2.4 Operating Environment 
+
+		2.5 Design and Implementation Constraints 
+
+		2.6 Assumptions and dependencies 
 
 3 System Features <br>
 
-3.1 Appointment Management <br>
-3.1.1 Description and Priority <br>
-3.1.2 Functional Requirements <br>
-REQ-3.1.2.1: Appropriate users (doctors, nurses, MOAs) shall create appointments from
-the Schedule page <br>
-3.2 User Identity Validation <br>
-3.2.1 Description and Priority <br>
-3.2.2 Functional Requirements<br>
-3.3 Patient Profile<br>
-3.3.1 Description and Priority <br>
-3.3.2 Functional Requirements <br>
-3.4 Ordering Lab Tests Portal <br>
-3.4.1 Functional Requirements <br>
-3.4.2 Functional Requirements <br>
+		3.1 Appointment Management 
 
-4 External Interface Requirements<br>
+				3.1.1 Description and Priority 
+
+				3.1.2 Functional Requirements 
+
+				REQ-3.1.2.1: Appropriate users (doctors, nurses, MOAs) shall create appointments from the Schedule page 
+
+		3.2 User Identity Validation 
+
+				3.2.1 Description and Priority
+
+				3.2.2 Functional Requirements
+
+		3.3 Patient Profile
+
+				3.3.1 Description and Priority 
+
+				3.3.2 Functional Requirements 
+
+		3.4 Ordering Lab Tests Portal 
+
+				3.4.1 Functional Requirements 
+
+				3.4.2 Functional Requirements 
+
+4 External Interface Requirements
 4.1 User Interfaces <br>
 4.2 Hardware Interfaces <br>
 4.3 Software Interfaces <br>
