@@ -138,3 +138,28 @@ on-premise system. The older system had an overwhelming UI design with too many 
 element choices and outdated security measures for sensitive data. Additionally, the backend was
 less reliable and hosted on-premises. this new follow-up system is being developed to address
 these limitations and improve the overall user experience and security of the system. <br>
+
+## 2.2 Product Features
+The following list provides a high-level overview of major user features that will be included in
+our OSCAR EMR replacement software:<br><br>
+● Securely login to the software upon opening, and be required to log in again after being
+inactive for a period of time.<br>
+● View an overview of a patient’s medical history, which will include the most critical
+information at the top of the file.<br>
+● View all available details of a patient’s medical history.<br>
+● Update and add new medical information for a patient.<br>
+● Create, modify, or view details of scheduled appointments and lab work for a patient.<br>
+● Add, remove, or edit a patient’s prescriptions, including dosage, date prescribed, and
+length of prescription.<br>
+● Access updated patient information at most 3 hours after it has been added to the
+system, and view the time that information was last updated.<br>
+
+## 2.3 User Classes and Characteristics
+For this application, there are two important user classes. Both classes will use this system equally
+as frequently but one class of users will have less access than the other due to the Principle of
+Least Privilege.<br>
+### 2.3.1 Ultimate Access
+The first and most important is the Ultimate Access class. This class will have access to all
+functionalities as they are entrusted with providing full care to the patients and need all of the
+available information on the system in order to be able to offer the best service. The users within
+this class will be clinic and hospital doctors and nurses.<br>
