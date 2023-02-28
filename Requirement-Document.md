@@ -22,41 +22,41 @@
 
 3 System Features <br>
 
-		3.1 Appointment Management 
+3.1 Appointment Management <br>
 
-				3.1.1 Description and Priority 
+3.1.1 Description and Priority <br>
+3.1.2 Functional Requirements <br>
 
-				3.1.2 Functional Requirements 
+REQ-3.1.2.1: Appropriate users (doctors, nurses, MOAs) shall create appointments from the Schedule page <br>
 
-				REQ-3.1.2.1: Appropriate users (doctors, nurses, MOAs) shall create appointments from the Schedule page 
+3.2 User Identity Validation <br>
 
-		3.2 User Identity Validation 
+3.2.1 Description and Priority<br>
+3.2.2 Functional Requirements<br>
 
-				3.2.1 Description and Priority
+3.3 Patient Profile<br>
 
-				3.2.2 Functional Requirements
+3.3.1 Description and Priority <br>
+3.3.2 Functional Requirements <br>
 
-		3.3 Patient Profile
+3.4 Ordering Lab Tests Portal <br>
 
-				3.3.1 Description and Priority 
+3.4.1 Functional Requirements <br>
+3.4.2 Functional Requirements <br>
 
-				3.3.2 Functional Requirements 
+4 External Interface Requirements<br>
 
-		3.4 Ordering Lab Tests Portal 
-
-				3.4.1 Functional Requirements 
-
-				3.4.2 Functional Requirements 
-
-4 External Interface Requirements
 4.1 User Interfaces <br>
 4.2 Hardware Interfaces <br>
 4.3 Software Interfaces <br>
 4.4 Communications Interfaces <br>
+
 5 Other Non-Functional Requirements <br>
+
 5.1 Performance Requirements <br>
 5.2 Safety Requirements <br>
 5.3 Security Requirements <br>
 5.4 Software Quality Attributes <br>
+
 6 Other Requirements <br>
 Appendix: Issues List <br>
