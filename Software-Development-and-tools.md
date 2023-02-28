@@ -1,1 +1,8 @@
-# Software Development and tools
+- Operating System: Mac, Windows, Linux
+- Programming Language: Python, JavaScript
+- Database: Neon DB
+- IDE/Framework: Visual Studio Code
+- Third-Party Software: e-pres, Lab Tests, Prescription and Appointments systems
+- Security Protocols: SSL, TLS
+- Testing Tools: Cypress, BrowserStack
+- Deployment Tools: Docker, Jenkins
