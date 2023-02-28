@@ -207,7 +207,7 @@ the system is able to validate user identities, such as a log-in system with use
 passwords.
 
 ## 2.6 Assumptions and dependencies
-Assumed Factors:<br>
+**Assumed Factors:**<br>
 ● We are assuming that the application will be developed for web browsers and mobile
 devices.<br>
 ● We are assuming that the application will need to be compatible with other third-party
