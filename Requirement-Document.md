@@ -5,7 +5,10 @@
 1.3 Glossary of Terms <br>
 1.4 References <br>
 1.5 Overview <br>
+
 2 Overall Description <br> 
+
+***
 2.1 Product Perspective<br>
 2.2 Product Features <br>
 2.3 User Classes and Characteristics <br>
@@ -41,3 +44,4 @@ the Schedule page <br>
 5.4 Software Quality Attributes <br>
 6 Other Requirements <br>
 Appendix: Issues List <br>
+***
