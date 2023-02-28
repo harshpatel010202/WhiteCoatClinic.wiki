@@ -75,3 +75,26 @@ uses, the Oscar EMR software, is not up to par. With this project, White Coat Cl
 providing Team Hungree with a brand new system which they can easily navigate, trust in terms
 of reliability and information security and use to obtain relevant information from integration
 partners. These will be the three main tenets White Coat Clinic will focus on with this project. <br>
+
+### 1.2 Project Scope
+We will be creating an EMR system that replaces the OSCAR EMR system.The purpose of our
+software, like OSCAR EMR, is to provide a way for medical professionals to view a patient's
+medical history, prescriptions, current conditions, and lab work.
+Creating an alternative to OSCAR EMR will make it easier for healthcare workers to view and
+submit vital information about patients that may be vital to ensuring their proper care. The
+updated user interface will reduce frustration and user error, and the new system architecture will
+be able to handle more users at a time and support faster global updates.
+As this software is meant to be a total replacement for OSCAR EMR, it will include all features
+of OSCAR that Team Hungree uses. Updating to a newer, more functional EMR system will not
+only benefit the healthcare workers of Team Hungree, but will also help ensure that patient care
+remains top-notch. <br>
+
+### 1.3 Glossary of Terms
+| Term | Definition |
+| ---- | ---------- |
+| EHR  | Electronic Health Record |
+| UI   | User Interface |
+| OSCAR EMR | Open Source Clinical Application and Resource |
+| E-pres | Electronic prescription |
+| MOA | Medical Office Assistant |
+
