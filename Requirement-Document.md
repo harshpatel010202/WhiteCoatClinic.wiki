@@ -359,3 +359,23 @@ schedules<br>
 ● The application will undergo pentesting from a third party every 6 months in order to
 ensure vulnerabilities are known<br>
 ● Internal pentesting will occur every month using OWASP ZAP [1]<br>
+● Vulnerabilities will be addressed upon discovery<br>
+● Text fields will be sanitized and will only allow white-listed input patterns<br>
+● HttpOnly Cookies will be used to prevent XSS<br>
+● Application updates will be automated and will not interfere with the system
+functionality while it is being updated<br>
+
+## 5.4 Software Quality Attributes
+The following section describes additional attributes that the software is required to have. These
+attributes are important to either the customers or the developers.<br>
+The software should be easily adaptable so that healthcare professionals can tailor their user
+experience to suit how they prefer to run their clinic without extensive intervention from
+developers. Adaptability should be prioritized over ease of learning because the software is
+intended to function similarly to other software that is currently in use/on the market.<br>
+Additionally, the software should not require frequent updates to operate properly, and outdated
+versions of the software should run smoothly. This ensures that vital medical software will be
+usable for the foreseeable future. Longevity should be prioritized over being up-to-date.<br>
+Finally, developers do need to make updates to the software, it should be easy to modify and
+expand. The program should not be made up of “legacy code” that is difficult to update and ages
+quickly. This will keep development and maintenance costs low, and ensure that the program will
+last a long time and remain working properly.
