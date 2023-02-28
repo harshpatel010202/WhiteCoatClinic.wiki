@@ -9,21 +9,16 @@
 
 2 Overall Description <br> 
 
-		2.1 Product Perspective
+2.1 Product Perspective <br>
+2.2 Product Features <br>
+2.3 User Classes and Characteristics <br>
 
-		2.2 Product Features 
+2.3.1 Ultimate Access <br>
+2.3.2 Partial Access <br>
 
-		2.3 User Classes and Characteristics 
-
-				2.3.1 Ultimate Access 
-
-				2.3.2 Partial Access 
-
-		2.4 Operating Environment 
-
-		2.5 Design and Implementation Constraints 
-
-		2.6 Assumptions and dependencies 
+2.4 Operating Environment <br>
+2.5 Design and Implementation Constraints <br>
+2.6 Assumptions and dependencies <br>
 
 3 System Features <br>
 
