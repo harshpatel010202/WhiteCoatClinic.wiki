@@ -65,6 +65,7 @@ Appendix: Issues List <br>
 | Name | Date | Reason for Changes | Version | 
 | ---- | ---- | ------------------ | ------- |
 | RD 1.0 | Feb. 10, 2023 | Initial version | 1 |
+| RD 2.0 | Mar. 04, 2023 | Updated According to Client Changes Request Document | 2 |
 
 ## 1 Introduction
 ### 1.1 Purpose
