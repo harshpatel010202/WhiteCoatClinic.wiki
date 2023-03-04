@@ -23,3 +23,7 @@
 - [ ] [Architecture (Mental-Model)](https://github.com/valwuzhere/SENG371_WCC/wiki/Architecture-(Mental-Model))
 - [ ] [UI](https://github.com/valwuzhere/SENG371_WCC/wiki/UI)
 - [ ] [Software Development and tools](https://github.com/valwuzhere/SENG371_WCC/wiki/Software-Development-and-tools)
+
+### Assignment 2 - Project Documents 2.0
+- [ ] [Requirement Document (RD)]()
+- [ ] [Architecture (Mental-Model)]()
