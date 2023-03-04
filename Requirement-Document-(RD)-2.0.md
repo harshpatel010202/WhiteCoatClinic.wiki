@@ -190,22 +190,8 @@ should be able to communicate with other applications, such as lab tests, prescr
 appointment systems. The system should also be able to integrate with popular healthcare
 tools, such as e-pres.<br><br>
 
-## 2.5 Design and Implementation Constraints
-The development team will be limited in using technologies, tools, and databases. The team will
-also need to adhere to certain corporate policies such as following the HIPAA regulations to
-ensure the secure storage and transmission of patient data. Additionally, the team will need to
-ensure the system is compliant with the laws of Canada and any other relevant jurisdictions. The
-team will also need to ensure the system is able to be deployed on-premise and allows for the
-secure storage and transmission of patient data. This will include encrypting patient data at rest
-and in transit. The team will also be responsible for ensuring the system is able to store data in a
-secure manner and that backup data is stored in a secure server located in Canada. The team will
-also need to ensure the system is able to easily export and print forms and records for patients in a
-timely manner. Additionally, the team will need to ensure the system is able to easily update
-globally within 3 hours of new information being added. Finally, the team will need to ensure the
-system is able to quickly and easily access patient information, schedule new appointments, order
-lab tests, and update patient information accordingly. Additionally, the team will need to ensure
-the system is able to validate user identities, such as a log-in system with usernames and
-passwords.
+## 2.5 Design and Implementation Constraints 
+The development team must adhere to corporate policies and relevant local, provincial, and federal regulations, such as HIPAA, as well as federal laws such as the Canadian Charter of Rights and Freedoms, the Access to Information Act, the Privacy Act, the Personal Information Protection and Electronic Documents Act (PIPEDA), and relevant jurisdictions such as Ontario’s Personal Health Information Protection Act (PHIPA), and Alberta’s Health Information Act (HIA). The system must be deployable on-premise and must provide secure data storage and transmission, through encryption of data both at rest and in transit. Backup data must be stored on a secure server located in Canada. Additionally, health professionals must be able to easily export and print forms and records for patients within 3 hours and must be able to globally update patient information within 3 hours. Moreover, the system should enable permitted users such as doctors and nurses to access patient information, schedule new appointments, order lab tests, and update patient information as required. Lastly, the system must validate user identities, such as through a log-in system with usernames and passwords.<br> **(Updated)** <br><br>
 
 ## 2.6 Assumptions and dependencies
 **Assumed Factors:**<br>
