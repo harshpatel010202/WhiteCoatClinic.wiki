@@ -216,13 +216,15 @@ systems such as Population health systems and applications.<br>
 #### 3.1.1 Description and Priority
 This feature will allow medical assistants and/or doctors to be able to schedule appointments with patients.
 This is of high priority as this is vital to the management of a clinic or hospital.
-#### 3.1.2 Functional Requirements
+#### 3.1.2 Functional Requirements **(Updated)**
 REQ-3.1.2.1: Appropriate users (doctors, nurses, MOAs) shall create appointments from the Schedule page<br><br>
 REQ-3.1.2.2: Appropriate users (doctors, nurses, MOAs) shall edit appointments from the Schedule page<br><br>
 REQ-3.1.2.3: Appropriate users (doctors, nurses, MOAs) shall delete appointments from the Schedule page<br><br>
 REQ-3.1.2.4: Appropriate users (doctors, nurses, MOAs, care aids) shall search for appointments by PHN from the Schedule page<br><br>
 REQ-3.1.2.5: Appropriate users (doctors, nurses, MOAs) shall search for appointments by patient name from the Schedule page<br><br>
 REQ-3.1.2.6: Appropriate users (doctors, nurses, MOAs) shall add notes to appointments<br><br>
+- To understand abbreviations, please refer to the Glossary of Terms
+
 
 ### 3.2 User Identity Validation
 #### 3.2.1 Description and Priority
