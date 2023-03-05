@@ -99,6 +99,7 @@ remains top-notch. <br>
 | E-pres | Electronic prescription |
 | MOA | Medical Office Assistant |
 | Pentesting | Also known as penetration testing, this is the permitted hacking of an application with the purpose of finding vulnerabilities before malicious actors do |
+| e-pres | Electronic Prescribing (the process of sending an electronic prescription from a healthcare provider to a pharmacy) |
 
 ### 1.4 References
 [1] OWASP, https://owasp.org/, [accessed at Feb, 2023] <br>
