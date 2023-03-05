@@ -90,7 +90,7 @@ of OSCAR that Team Hungree uses. Updating to a newer, more functional EMR system
 only benefit the healthcare workers of Team Hungree, but will also help ensure that patient care
 remains top-notch. <br>
 
-### 1.3 Glossary of Terms
+### 1.3 Glossary of Terms (Updated)
 | Term | Definition |
 | ---- | ---------- |
 | EHR  | Electronic Health Record |
