@@ -99,7 +99,6 @@ remains top-notch. <br>
 | E-pres | Electronic prescription |
 | MOA | Medical Office Assistant |
 | Pentesting | Also known as penetration testing, this is the permitted hacking of an application with the purpose of finding vulnerabilities before malicious actors do |
-| e-pres | Electronic Prescribing (the process of sending an electronic prescription from a healthcare provider to a pharmacy) |
 
 ### 1.4 References
 [1] OWASP, https://owasp.org/, [accessed at Feb, 2023] <br>
@@ -308,24 +307,24 @@ update the patient lab report, the service will generate electronic lab reports 
 printed.
 
 ## 5 Other Non-Functional Requirements
-### 5.1 Performance Requirements
+### 5.1 Performance Requirements (updated)
 The following section describes the performance requirements for the EMR software and explains
 why these performance requirements are necessary. <br><br>
 ● Global updates at least every 3 hrs - this is important because medical professionals need to
 have access to updated patient information<br>
 ● Extremely low downtime - medical professionals need access to patient information around
-the clock<br>
+the clock. The system will have a 9.99% uptime and will only go down for updates during the night time of each region that uses it<br>
 ● Minimal lag on button clicks - the software should work as intended and not hang or lag to
-maximize time efficiency<br>
-### 5.2 Safety Requirements
+maximize time efficiency. The maximum loading time for each button click shall be less than 0.5 seconds<br>
+### 5.2 Safety Requirements (updated)
 The following section describes the safety requirements for EMR software.<br>
-● Proper secure storage of patient data - cannot leak patient medical records<br>
-● Proper authentication - cannot have anyone not authorized to see patient data<br>
-● Proper backups of data - cannot risk losing medical records<br>
+● Secure storage of patient data - cannot leak patient medical records<br>
+● Authentication - cannot have anyone not authorized to see patient data. Access controls are not breacheable <br>
+● Complete and safe backups of data - cannot risk losing medical records<br>
 ● Prevent unauthorized access (Spoofing, Tampering, Repudiation)<br>
-● Prevent the loss of data, prevent Information Disclosure (preserve confidentiality) prevent
+● Prevent the loss of data, prevent Information Disclosure/preserve confidentiality, and prevent
 denial of service<br>
-### 5.3 Security Requirements (Updated)
+### 5.3 Security Requirements (updated)
 The following section describes security requirements for EMR software.<br>
 ● Every piece of code pushed into production will undergo static code analysis with
 SonarCloud in order to catch vulnerabilities before they are released<br>
@@ -367,6 +366,5 @@ At this point in the project, the other requirements are not determined by our t
 may receive additional requirements as we move further.<br><br>
 **Appendix: Issues List**<br><br>
 The following is a list of pending issues that have not yet been resolved:<br>
-- Must gather other requirements
 - Must finalize the technologies being used for the software project
 - Need to gather and schedule for future project deadlines that are currently unknown
