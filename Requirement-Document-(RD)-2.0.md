@@ -174,7 +174,7 @@ module and basic appointment information (no details). Care aids will be granted
 prescriptions and medical condition information. Lab Technicians will be allowed to upload test
 results to the system.<br>
 
-## 2.4 Operating Environment
+## 2.4 Operating Environment **(Updated)**
 **Hardware Platform:**<br><br> The hardware platform of the White Coat Clinic EHR system should
 include a server and a set of client machines. The server should be able to handle multiple
 concurrent users and should be equipped with an adequate amount of RAM and storage
@@ -185,7 +185,7 @@ Debian and Ubuntu, in order to ensure high performance and stability. The client
 should be able to support the latest versions of Windows, MacOS, iOS and Android operating
 systems. (The term latest versions is used since the web application is in the process of development and OSs release new versions frequently)<br><br>
 **Software Components and Applications:**<br><br> The EHR system should be built on a web-based
-platform, such as Apache or Nginx. The system should also include a database, such as MySQL,
+platforms, such as Apache or Nginx. The system should also include a database, such as MySQL,
 MongoDB, or PostgreSQL, to store patient and administrative data. Additionally, the system
 should be able to communicate with other applications, such as lab tests, prescription and
 appointment systems. The system should also be able to integrate with popular healthcare
