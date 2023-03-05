@@ -217,7 +217,7 @@ systems such as Population health systems and applications.<br>
 #### 3.1.1 Description and Priority
 This feature will allow medical assistants and/or doctors to be able to schedule appointments with patients.
 This is of high priority as this is vital to the management of a clinic or hospital.
-#### 3.1.2 Functional Requirements
+#### 3.1.2 Functional Requirements (updated)
 REQ-3.1.2.1: Appropriate users (doctors, nurses, Medical Office Assistants (MOAs)) shall create appointments from the Schedule page<br><br>
 REQ-3.1.2.2: Appropriate users (doctors, nurses, MOAs) shall edit appointments from the Schedule page<br><br>
 REQ-3.1.2.3: Appropriate users (doctors, nurses, MOAs) shall delete appointments from the Schedule page<br><br>
@@ -233,7 +233,7 @@ authentication, or biometric authentication. This method should be easy to use a
 should provide a secure layer of protection for the patient data stored in the system. Furthermore,
 the system should be designed with an additional layer of security, such as user access
 management, to ensure that only authorized users can access the system.
-#### 3.2.2 Functional Requirements
+#### 3.2.2 Functional Requirements (Updated)
 REQ-3.2.2.1 Log In (Tokens): The system should provide users with a secure login method that utilizes tokens for authentication. The token should be unique for each user and consist of a combination of letters and numbers that are randomly generated. The token should be valid for a period of time, after which it should expire and require the user to generate a new token to access the system. In collaboration with REQ-3.2.2.3, tokens are generated only when correct credentials are entered and the user provides the accurate one-time code sent to either their email or phone number. Where the code is sent depends on the user’s preferences. <br><br>
 REQ-3.2.2.2 Auto Log Out: The system should provide users with an auto-log-out option after 60
 minutes of inactivity. This feature should be enabled by default and provide users with the ability to
@@ -324,7 +324,7 @@ The following section describes the safety requirements for EMR software.<br>
 ● Prevent unauthorized access (Spoofing, Tampering, Repudiation)<br>
 ● Prevent the loss of data, prevent Information Disclosure (preserve confidentiality) prevent
 denial of service<br>
-### 5.3 Security Requirements (updated)
+### 5.3 Security Requirements (Updated)
 The following section describes security requirements for EMR software.<br>
 ● Every piece of code pushed into production will undergo static code analysis with
 SonarCloud in order to catch vulnerabilities before they are released<br>
