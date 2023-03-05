@@ -185,8 +185,7 @@ Debian and Ubuntu, in order to ensure high performance and stability. The client
 should be able to support the latest versions of Windows, MacOS, iOS and Android operating
 systems. (The term latest versions is used since the web application is in the process of development and OSs release new versions frequently)<br><br>
 **Software Components and Applications:**<br><br> The EHR system should be built on a web-based
-platform, such as Apache or Nginx, and should be written in a programming language such as
-Python, Node.js, or Java. The system should also include a database, such as MySQL,
+platform, such as Apache or Nginx. The system should also include a database, such as MySQL,
 MongoDB, or PostgreSQL, to store patient and administrative data. Additionally, the system
 should be able to communicate with other applications, such as lab tests, prescription and
 appointment systems. The system should also be able to integrate with popular healthcare
