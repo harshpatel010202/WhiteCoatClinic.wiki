@@ -202,17 +202,14 @@ software and applications, such as laboratory systems, to ensure data accuracy a
 reliability.<br>
 ● We are assuming that the application will be hosted on a secure server with adequate
 storage and processing power to handle the increased amount of data.<br>
-● We are assuming that the user interface will be intuitive and easy to use.<br>
-● We are assuming that the application will be able to connect to other third-party systems to
-access and/or share data.<br><br>
+● We are assuming that the application will be able to connect to other third-party systems such as Clinical Lab Systems, Health Insurance Systems, and Government/State health information systems to access and/or share data.<br><br>
 
 **Dependencies:**<br>
-● The project has a dependency on third-party software components that will be used in the
+● The project has a dependency on third-party software components such as Clinical Lab Systems that will be used in the
 application.<br>
 ● The project has a dependency on the availability of secure server hosting.<br>
-● The project has a dependency on the user interface being intuitive and easy to use.<br>
 ● The project has a dependency on the application being compatible with other third-party
-systems and applications.<br>
+systems such as Population health systems and applications.<br>
 
 ## 3 System Features
 ### 3.1 Appointment Management
