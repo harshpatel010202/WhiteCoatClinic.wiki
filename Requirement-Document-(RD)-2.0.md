@@ -330,24 +330,24 @@ The following section describes the safety requirements for EMR software.<br>
 ● Prevent unauthorized access (Spoofing, Tampering, Repudiation)<br>
 ● Prevent the loss of data, prevent Information Disclosure (preserve confidentiality) prevent
 denial of service<br>
-### 5.3 Security Requirements
+### 5.3 Security Requirements (updated)
 The following section describes security requirements for EMR software.<br>
 ● Every piece of code pushed into production will undergo static code analysis with
 SonarCloud in order to catch vulnerabilities before they are released<br>
 ● The login functionality will require multi-factor authentication via email or text
-message<br>
-● Every unsuccessful login will be logged and assessed<br>
+message. The user shall have the option to choose<br>
+● Every unsuccessful login will be logged and assessed by the security team. The user is allowed 3 incorrect attempts. If they reach that limit, they will not be allowed to log in until they reset their password. They can request to change their password by clicking the button that will pop up underneath the credential fields and they shall provide the email address that is associated with their account<br>
 ● Sensitive data will be in a separate database from other data such as appointment
 schedules<br>
 ● Sensitive data will be encrypted in transit and the rest<br>
-● Trusted and current encryption algorithms will be used<br>
+● Trusted and current encryption algorithms will be used such as the Advanced Encryption Standard<br>
 ● User profiles ensure access control<br>
-● Servers will be set up in Canada<br>
+● Servers will be hosted within Canada<br>
 ● The application will undergo pentesting from a third party every 6 months in order to
 ensure vulnerabilities are known<br>
 ● Internal pentesting will occur every month using OWASP ZAP [1]<br>
-● Vulnerabilities will be addressed upon discovery<br>
-● Text fields will be sanitized and will only allow white-listed input patterns<br>
+● Vulnerabilities will be addressed upon discovery by the security team who will asses their priority. High priority and high severity vulnerabilities will be resolved first<br>
+● Text fields will be sanitized and will only allow white-listed input patterns. The patterns are decided on by the security team in order to rule out and scripts and queries that may be inserted<br>
 ● HttpOnly Cookies will be used to prevent XSS<br>
 ● Application updates will be automated and will not interfere with the system
 functionality while it is being updated<br>
