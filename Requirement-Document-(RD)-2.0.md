@@ -183,7 +183,7 @@ be supported, such as desktop computers, laptops, tablets and mobile phones.<br>
 **Operating System and Versions:**<br><br> The server should run a Linux operating system, such as
 Debian and Ubuntu, in order to ensure high performance and stability. The client machines
 should be able to support the latest versions of Windows, MacOS, iOS and Android operating
-systems.<br><br>
+systems. (The term latest versions is used since the web application is in the process of development and OSs release new versions frequently)<br><br>
 **Software Components and Applications:**<br><br> The EHR system should be built on a web-based
 platform, such as Apache or Nginx, and should be written in a programming language such as
 Python, Node.js, or Java. The system should also include a database, such as MySQL,
