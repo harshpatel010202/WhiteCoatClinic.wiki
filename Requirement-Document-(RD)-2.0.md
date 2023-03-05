@@ -98,6 +98,7 @@ remains top-notch. <br>
 | OSCAR EMR | Open Source Clinical Application and Resource |
 | E-pres | Electronic prescription |
 | MOA | Medical Office Assistant |
+| Pentesting | Also known as penetration testing, this is the permitted hacking of an application with the purpose of finding vulnerabilities before malicious actors do |
 
 ### 1.4 References
 [1] OWASP, https://owasp.org/, [accessed at Feb, 2023] <br>
@@ -216,15 +217,13 @@ systems such as Population health systems and applications.<br>
 #### 3.1.1 Description and Priority
 This feature will allow medical assistants and/or doctors to be able to schedule appointments with patients.
 This is of high priority as this is vital to the management of a clinic or hospital.
-#### 3.1.2 Functional Requirements **(Updated)**
-REQ-3.1.2.1: Appropriate users (doctors, nurses, MOAs) shall create appointments from the Schedule page<br><br>
+#### 3.1.2 Functional Requirements
+REQ-3.1.2.1: Appropriate users (doctors, nurses, Medical Office Assistants (MOAs)) shall create appointments from the Schedule page<br><br>
 REQ-3.1.2.2: Appropriate users (doctors, nurses, MOAs) shall edit appointments from the Schedule page<br><br>
 REQ-3.1.2.3: Appropriate users (doctors, nurses, MOAs) shall delete appointments from the Schedule page<br><br>
 REQ-3.1.2.4: Appropriate users (doctors, nurses, MOAs, care aids) shall search for appointments by PHN from the Schedule page<br><br>
 REQ-3.1.2.5: Appropriate users (doctors, nurses, MOAs) shall search for appointments by patient name from the Schedule page<br><br>
 REQ-3.1.2.6: Appropriate users (doctors, nurses, MOAs) shall add notes to appointments<br><br>
-- To understand abbreviations, please refer to the Glossary of Terms
-
 
 ### 3.2 User Identity Validation
 #### 3.2.1 Description and Priority
@@ -235,11 +234,7 @@ should provide a secure layer of protection for the patient data stored in the s
 the system should be designed with an additional layer of security, such as user access
 management, to ensure that only authorized users can access the system.
 #### 3.2.2 Functional Requirements
-REQ-3.2.2.1 Log In (Tokens): The system should provide users with a secure login method that
-utilizes tokens for authentication. The token should be unique for each user and consist of a
-combination of letters and numbers that are randomly generated. The token should be valid for a
-period of time, after which it should expire and require the user to generate a new token to access
-the system.<br><br>
+REQ-3.2.2.1 Log In (Tokens): The system should provide users with a secure login method that utilizes tokens for authentication. The token should be unique for each user and consist of a combination of letters and numbers that are randomly generated. The token should be valid for a period of time, after which it should expire and require the user to generate a new token to access the system. In collaboration with REQ-3.2.2.1, tokens are generated only when correct credentials are entered and the user provides the accurate one-time code sent to either their email or phone number. Where the code is sent depends on the user’s preferences. <br><br>
 REQ-3.2.2.2 Auto Log Out: The system should provide users with an auto-log-out option after 60
 minutes of inactivity. This feature should be enabled by default and provide users with the ability to
 disable it if desired. Additionally, the system should provide users with the ability to manually log
@@ -335,7 +330,7 @@ The following section describes security requirements for EMR software.<br>
 SonarCloud in order to catch vulnerabilities before they are released<br>
 ● The login functionality will require multi-factor authentication via email or text
 message. The user shall have the option to choose<br>
-● Every unsuccessful login will be logged and assessed by the security team. The user is allowed 3 incorrect attempts. If they reach that limit, they will not be allowed to log in until they reset their password. They can request to change their password by clicking the button that will pop up underneath the credential fields and they shall provide the email address that is associated with their account<br>
+● Every unsuccessful login will be logged and assessed by the security team. The user is allowed 3 incorrect attempts. If they reach that limit, they will not be allowed to log in until they reset their password. They can request to change their password by clicking the button that will pop up underneath the credential fields and they shall provide the email address that is associated with their account. If the actor is deemed to be malicious by the security team, the page will become unavailable for that IP unless the user contacts White Coast Clinic to verify their identity<br>
 ● Sensitive data will be in a separate database from other data such as appointment
 schedules<br>
 ● Sensitive data will be encrypted in transit and the rest<br>
