@@ -329,20 +329,15 @@ printed.
 ### 5.1 Performance Requirements
 The following section describes the performance requirements for the EMR software and explains
 why these performance requirements are necessary. <br><br>
-● Global updates at least every 3 hrs - this is important because medical professionals need to
-have access to updated patient information<br>
-● Extremely low downtime - medical professionals need access to patient information around
-the clock<br>
-● Minimal lag on button clicks - the software should work as intended and not hang or lag to
-maximize time efficiency<br>
+● Global updates at least every 3 hrs - this is important because medical professionals need to have access to updated patient information<br>
+● A minimum of 99% uptime - medical professionals need access to patient information around the clock<br>
+● Lag on button clicks and similar operations should be < 50ms - the software should not lag to maximize time efficiency<br>
 ### 5.2 Safety Requirements
 The following section describes the safety requirements for EMR software.<br>
-● Proper secure storage of patient data - cannot leak patient medical records<br>
-● Proper authentication - cannot have anyone not authorized to see patient data<br>
-● Proper backups of data - cannot risk losing medical records<br>
-● Prevent unauthorized access (Spoofing, Tampering, Repudiation)<br>
-● Prevent the loss of data, prevent Information Disclosure (preserve confidentiality) prevent
-denial of service<br>
+● End-to-end encrypted cloud storage of patient data - patient medical records should be securely stored<br>
+● Secure authentication process - unauthorized parties should not access private patient data<br>
+● Encrypted backups of data are created once every 3 hours - cannot risk losing medical records<br>
+● Servers have DOS defense - the software and patient data should be accessible at all times<br>
 ### 5.3 Security Requirements
 The following section describes security requirements for EMR software.<br>
 ● Every piece of code pushed into production will undergo static code analysis with
