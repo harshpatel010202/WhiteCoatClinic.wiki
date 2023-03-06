@@ -28,4 +28,4 @@
 - [ ] [Requirement Document (RD) 2.0](https://github.com/valwuzhere/SENG371_WCC/wiki/Requirement-Document-(RD)-2.0)
 - [ ] [Architecture (Mental-Model) 2.0](https://github.com/valwuzhere/SENG371_WCC/wiki/Architecture-(Mental-Model)-2.0)
 - [ ] [Changes Request Document For Developers](https://github.com/valwuzhere/SENG371_WCC/wiki/Changes-Request)
-- [ ] [Tools Used(Tools-Used)](https://github.com/valwuzhere/SENG371_WCC/wiki/Tools-Used)
+- [ ] [Tools Used Information](https://github.com/valwuzhere/SENG371_WCC/wiki/Tools-Used)
