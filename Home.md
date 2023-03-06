@@ -27,3 +27,4 @@
 ### Assignment 2 - Project Documents 2.0
 - [ ] [Requirement Document (RD) 2.0](https://github.com/valwuzhere/SENG371_WCC/wiki/Requirement-Document-(RD)-2.0)
 - [ ] [Architecture (Mental-Model) 2.0](https://github.com/valwuzhere/SENG371_WCC/wiki/Architecture-(Mental-Model)-2.0)
+- [ ] [Changes Request Document(Changes-Request)](https://github.com/valwuzhere/SENG371_WCC/wiki/Architecture-(Changes-Request))
