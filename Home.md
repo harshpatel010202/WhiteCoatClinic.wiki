@@ -32,3 +32,4 @@
 
 ### Assignment 3 - Project Documents 3.0
 - [ ] [RCA and GQM for Task Management Feature](https://github.com/harshpatel010202/SENG371_WCC/blob/main/RCA%20and%20GQM.pdf)
+- [ ] [RCA and QGM for Reminders Feature](https://github.com/harshpatel010202/SENG371_WCC/files/11048692/RCA.and.QGM.2.pdf)
