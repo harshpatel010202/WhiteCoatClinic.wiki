@@ -34,6 +34,5 @@
 - [ ] [RCA and GQM for Task Management Feature](https://github.com/harshpatel010202/SENG371_WCC/blob/main/RCA%20and%20GQM.pdf)
 - [ ] [RCA and QGM for Reminders Feature](https://github.com/harshpatel010202/SENG371_WCC/files/11048692/RCA.and.QGM.2.pdf)
 - [ ] [RCA and QGM for Patient Profile Search] 
-- [ ] [RCA and QGM for Add Patient Encounter Feature] 
-[RCA and GQM for Add Patient Encounter Feature.pdf](https://github.com/harshpatel010202/SENG371_WCC/files/11066108/RCA.and.GQM.for.Add.Patient.Encounter.Feature.pdf)
+- [RCA and GQM for Add Patient Encounter Feature](https://github.com/harshpatel010202/SENG371_WCC/files/11066108/RCA.and.GQM.for.Add.Patient.Encounter.Feature.pdf)
 
