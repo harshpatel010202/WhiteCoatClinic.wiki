@@ -33,6 +33,6 @@
 ### Assignment 3 - Project Documents 3.0
 - [ ] [RCA and GQM for Task Management Feature](https://github.com/harshpatel010202/SENG371_WCC/blob/main/RCA%20and%20GQM.pdf)
 - [ ] [RCA and QGM for Reminders Feature](https://github.com/harshpatel010202/SENG371_WCC/blob/main/RCA.and.QGM.2.pdf)
-- [ ] [RCA and GQM for Patient Profile Search](https://github.com/harshpatel010202/SENG371_WCC/blob/main/RCA.and.GQM.for.Patient.Profile.Search.pdf)
-- [ ] [RCA and GQM for Add Patient Encounter Feature](https://github.com/harshpatel010202/SENG371_WCC/blob/main/RCA.and.GQM.for.Add.Patient.Encounter.Feature.pdf)
+- [ ] [RCA and GQM for Patient Profile Search](https://github.com/harshpatel010202/SENG371_WCC/blob/main/RCA%20and%20GQM%20for%20Patient%20Profile%20Search.pdf)
+- [ ] [RCA and GQM for Add Patient Encounter Feature](https://github.com/harshpatel010202/SENG371_WCC/blob/main/RCA%20and%20GQM%20for%20Patient%20Encounter%20Feature.pdf)
 
