@@ -36,3 +36,6 @@
 - [ ] [RCA and GQM for Patient Profile Search](https://github.com/harshpatel010202/SENG371_WCC/blob/main/RCA%20and%20GQM%20for%20Patient%20Profile%20Search.pdf)
 - [ ] [RCA and GQM for Add Patient Encounter Feature](https://github.com/harshpatel010202/SENG371_WCC/blob/main/RCA%20and%20GQM%20for%20Patient%20Encounter%20Feature.pdf)
 - [ ] [RCA and GQM for Patient Portal](https://github.com/harshpatel010202/SENG371_WCC/blob/main/RCA%20and%20GQM%20for%20Patient%20Portal.pdf)
+
+### Assignment 4 - Project Documents 4.0
+- [ ] [Another CI/CD - Nuclei]
