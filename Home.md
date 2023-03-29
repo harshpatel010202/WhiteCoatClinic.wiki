@@ -38,4 +38,4 @@
 - [ ] [RCA and GQM for Patient Portal](https://github.com/harshpatel010202/SENG371_WCC/blob/main/RCA%20and%20GQM%20for%20Patient%20Portal.pdf)
 
 ### Assignment 4 - Project Documents 4.0
-- [ ] [Another CI/CD - Nuclei]
+- [ ] [CI/CD Summary](https://github.com/harshpatel010202/SENG371_WCC/blob/main/CI_CD%20-%20summary.pdf)
