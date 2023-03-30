@@ -39,4 +39,4 @@
 
 ### Assignment 4 - Project Documents 4.0
 - [ ] [CI/CD Summary](https://github.com/harshpatel010202/SENG371_WCC/blob/main/CI_CD%20-%20summary.pdf)
-- [ ] [Tools Used Information](https://github.com/valwuzhere/SENG371_WCC/wiki/Tools-Used)
+- [ ] [Tools Used Information](https://github.com/harshpatel010202/SENG371_WCC/blob/main/Tools%20Used%20Information%202.0)
