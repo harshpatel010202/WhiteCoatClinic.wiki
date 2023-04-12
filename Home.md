@@ -41,5 +41,4 @@
 - [ ] [CI/CD Summary](https://github.com/harshpatel010202/SENG371_WCC/blob/main/CI_CD%20-%20summary.pdf)
 - [ ] [Tools Used Information](https://github.com/harshpatel010202/SENG371_WCC/blob/main/Tools%20Used%20Information%202.0)
 - [ ] [20% to 30% Changes Given to Developers](https://github.com/harshpatel010202/harshpatel010202.github.io/blob/main/Recommended_Changes_from_Group_9%20(1).pdf)
-- [ ] [Changes Received From Our Clients]
-(https://github.com/harshpatel010202/harshpatel010202.github.io/blob/main/Request_for_Changes_Document%20(2).pdf)
+- [ ] [Changes Received From Our Clients](https://github.com/harshpatel010202/harshpatel010202.github.io/blob/main/Request_for_Changes_Document%20(2).pdf)
