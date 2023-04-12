@@ -91,7 +91,7 @@ of OSCAR that Team Hungree uses. Updating to a newer, more functional EMR system
 only benefit the healthcare workers of Team Hungree, but will also help ensure that patient care
 remains top-notch. <br>
 
-### 1.3 Glossary of Terms (Updated)
+### 1.3 Glossary of Terms
 | Term | Definition |
 | ---- | ---------- |
 | EHR  | Electronic Health Record |
@@ -175,7 +175,7 @@ module and basic appointment information (no details). Care aids will be granted
 prescriptions and medical condition information. Lab Technicians will be allowed to upload test
 results to the system.<br>
 
-## 2.4 Operating Environment **(Updated)**
+## 2.4 Operating Environment
 **Hardware Platform:**<br><br> The hardware platform of the White Coat Clinic EHR system should
 include a server and a set of client machines. The server should be able to handle multiple
 concurrent users and should be equipped with an adequate amount of RAM and storage
@@ -192,10 +192,10 @@ should be able to communicate with other applications, such as lab tests, prescr
 appointment systems. The system should also be able to integrate with popular healthcare
 tools, such as e-pres.<br><br>
 
-## 2.5 Design and Implementation Constraints **(Updated)**
+## 2.5 Design and Implementation Constraints
 The development team must adhere to corporate policies and relevant local, provincial, and federal regulations, such as HIPAA, as well as federal laws such as the Canadian Charter of Rights and Freedoms, the Access to Information Act, the Privacy Act, the Personal Information Protection and Electronic Documents Act (PIPEDA), and relevant jurisdictions such as Ontario’s Personal Health Information Protection Act (PHIPA), and Alberta’s Health Information Act (HIA). The system must be deployable on-premise and must provide secure data storage and transmission, through encryption of data both at rest and in transit. Backup data must be stored on a secure server located in Canada. Additionally, health professionals must be able to easily export and print forms and records for patients within 3 hours and must be able to globally update patient information within 3 hours. Moreover, the system should enable permitted users such as doctors and nurses to access patient information, schedule new appointments, order lab tests, and update patient information as required. Lastly, the system must validate user identities, such as through a log-in system with usernames and passwords.<br><br>
 
-## 2.6 Assumptions and dependencies **(Updated)**
+## 2.6 Assumptions and dependencies 
 **Assumed Factors:**<br>
 ● We are assuming that the application will be developed for web browsers and mobile
 devices.<br>
@@ -218,7 +218,7 @@ systems such as Population health systems and applications.<br>
 #### 3.1.1 Description and Priority
 This feature will allow medical assistants and/or doctors to be able to schedule appointments with patients.
 This is of high priority as this is vital to the management of a clinic or hospital.
-#### 3.1.2 Functional Requirements (updated)
+#### 3.1.2 Functional Requirements 
 REQ-3.1.2.1: Appropriate users (doctors, nurses, Medical Office Assistants (MOAs)) shall create appointments from the Schedule page<br><br>
 REQ-3.1.2.2: Appropriate users (doctors, nurses, MOAs) shall edit appointments from the Schedule page<br><br>
 REQ-3.1.2.3: Appropriate users (doctors, nurses, MOAs) shall delete appointments from the Schedule page<br><br>
@@ -234,7 +234,7 @@ authentication, or biometric authentication. This method should be easy to use a
 should provide a secure layer of protection for the patient data stored in the system. Furthermore,
 the system should be designed with an additional layer of security, such as user access
 management, to ensure that only authorized users can access the system.
-#### 3.2.2 Functional Requirements (Updated)
+#### 3.2.2 Functional Requirements 
 REQ-3.2.2.1 Log In (Tokens): The system should provide users with a secure login method that utilizes tokens for authentication. The token should be unique for each user and consist of a combination of letters and numbers that are randomly generated. The token should be valid for a period of time, after which it should expire and require the user to generate a new token to access the system. In collaboration with REQ-3.2.2.3, tokens are generated only when correct credentials are entered and the user provides the accurate one-time code sent to either their email or phone number. Where the code is sent depends on the user’s preferences. <br><br>
 REQ-3.2.2.2 Auto Log Out: The system should provide users with an auto-log-out option after 60
 minutes of inactivity. This feature should be enabled by default and provide users with the ability to
@@ -308,7 +308,7 @@ update the patient lab report, the service will generate electronic lab reports 
 printed.
 
 ## 5 Other Non-Functional Requirements
-### 5.1 Performance Requirements (updated)
+### 5.1 Performance Requirements 
 The following section describes the performance requirements for the EMR software and explains
 why these performance requirements are necessary. <br><br>
 ● Global updates at least every 3 hrs - this is important because medical professionals need to
@@ -317,7 +317,7 @@ have access to updated patient information<br>
 the clock. The system will have a 9.99% uptime and will only go down for updates during the night time of each region that uses it<br>
 ● Minimal lag on button clicks - the software should work as intended and not hang or lag to
 maximize time efficiency. The maximum loading time for each button click shall be less than 0.5 seconds<br>
-### 5.2 Safety Requirements (updated)
+### 5.2 Safety Requirements 
 The following section describes the safety requirements for EMR software.<br>
 ● Secure storage of patient data - cannot leak patient medical records<br>
 ● Authentication - cannot have anyone not authorized to see patient data. Access controls are not breacheable <br>
@@ -325,7 +325,7 @@ The following section describes the safety requirements for EMR software.<br>
 ● Prevent unauthorized access (Spoofing, Tampering, Repudiation)<br>
 ● Prevent the loss of data, prevent Information Disclosure/preserve confidentiality, and prevent
 denial of service<br>
-### 5.3 Security Requirements (updated)
+### 5.3 Security Requirements 
 The following section describes security requirements for EMR software.<br>
 ● Every piece of code pushed into production will undergo static code analysis with
 SonarCloud in order to catch vulnerabilities before they are released<br>
