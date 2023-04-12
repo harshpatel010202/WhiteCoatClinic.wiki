@@ -43,4 +43,4 @@
 - [ ] [20% to 30% Changes Given to Developers](https://github.com/harshpatel010202/harshpatel010202.github.io/blob/main/Recommended_Changes_from_Group_9%20(1).pdf)
 - [ ] [Changes Received from Our Clients](https://github.com/harshpatel010202/harshpatel010202.github.io/blob/main/Request_for_Changes_Document%20(2).pdf)
 - [ ] [Finalize the Requirement Document](https://github.com/harshpatel010202/harshpatel010202.github.io/wiki/Finalize-the-Requirement-Document)
-- [ ] [Architecture (Mental-Model) 3.0] ![A4 deployment diagram](https://user-images.githubusercontent.com/70349770/231423674-6eab61c9-1237-4934-bd7b-ba5be1b00e55.png)
+- [ ] [Architecture (Mental-Model) 3.0]()
