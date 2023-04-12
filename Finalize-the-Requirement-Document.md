@@ -66,6 +66,7 @@ Appendix: Issues List <br>
 | ---- | ---- | ------------------ | ------- |
 | RD 1.0 | Feb. 10, 2023 | Initial version | 1 |
 | RD 2.0 | Mar. 04, 2023 | Updated According to Client Changes Request Document | 2 |
+| RD 3.0 | April. 04, 2023 | Finalize the Requirement Document | 3 |
 
 ## 1 Introduction
 ### 1.1 Purpose
@@ -361,10 +362,24 @@ expand. The program should not be made up of “legacy code” that is difficult
 quickly. This will keep development and maintenance costs low, and ensure that the program will
 last a long time and remain working properly.
 
-## 6 Other Requirements
-At this point in the project, the other requirements are not determined by our team. However, we
-may receive additional requirements as we move further.<br><br>
+## 6 Other Requirements (Updated)
+On April 04 2023, we have received 4 changes from the clients and they were as follows:
+
+
+1. Clean the interface to make it more organized  
+2. By default, make the sidebar visible even when the hamburger menu is not clicked.  
+3. Make the schedule editable.  
+4. Fix the bug where navigation to medical history through the button on the home page was not working.
+  
+The changes received from our clients were discussed by our team and came to the following conclusion.
+
+1. Our team believed that the first change of cleaning the interface did not need to be changed since it seemed to us that the interface was as clean as possible. This change was feasible but because of the opinion and experience of using other medical software help us conclude that implementing this change was not essential.  
+
+2. In addition, the second change request by our clients was disregarded because after discussion with the team, it was concluded that in most softwares the sidebar is never visible since it makes the interface more cluttered.  
+
+3. Furthermore, the change requested to make the schedule editable was very essential to our application but we were not able to perform this change within the given timeframe so it seemed that it was not a feasible change given the timeframe and tough exam schedules for all the teammates.  
+
+4. Our team was able to fix the bug mentioned by our clients where the navigation for the medical history page from the home page was not working. This bug was fixed since it was feasible and essential.<br><br>  
 **Appendix: Issues List**<br><br>
 The following is a list of pending issues that have not yet been resolved:<br>
-- Must finalize the technologies being used for the software project
-- Need to gather and schedule for future project deadlines that are currently unknown
+- Must work later on the third change requested by our clients where they asked us to make the schedule editable.
