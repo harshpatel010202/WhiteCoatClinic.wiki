@@ -1,0 +1,49 @@
+To improve the appointment scheduling process and increase the likelihood that clients will
+attend their appointments, we have adapted software self-adaptation in a variety of creative ways
+in our application. We implemented a feature that allows users to prioritize their duties based on
+importance and deadlines, ensuring that no duties are missed and high-priority duties are
+completed first.
+In order to ensure the security and stability of our software, we integrated Nuclei, an open-source
+vulnerability scanning tool, into our GitHub continuous integration and continuous delivery
+process. In the .github/workflows folder, a yml file was created that triggered the workflow
+whenever a push occurred. As a result of Nuclei's scanning service, we can identify and address
+any security issues in our software, ensuring that our software remains secure and stable
+throughout its development lifecycle. Our CI/CD pipeline incorporates Nuclei into the
+development process, enabling us to identify and address potential issues early in the
+development process, reducing the risk of security breaches and ensuring the quality of our
+software.
+We have also implemented semantic commits as part of our CI/CD process in addition to Nuclei.
+Semantic commits are structured and informative commits that facilitate the understanding of the
+changes made by a specific commit. There is a yml file in the .github/workflows folder that is
+triggered whenever a pull request is created. As a result of this yml file,
+amannn/action-semantic-pull-request@v5 is being used to ensure that all commit inside a pull
+request are semantic commits. By using semantic commits, we are able to easily understand the
+changes made with a specific pull request, making the process of reviewing and merging changes
+more efficient and effective.
+The benefits of Nuclei and semantic commits have led us to incorporate them into our
+continuous integration and continuous delivery process. By detecting potential vulnerabilities
+early in the development process, they help us ensure the security and stability of our software.
+As a result, we are able to address security issues promptly and ensure that our software remains
+stable and secure throughout its lifecycle. The second benefit of semantic commits is that they
+facilitate the process of reviewing and merging changes as they provide clear and structured
+information about the changes made in each commit. The development process is smoother and
+more organized when we are able to understand the changes made by different developers.
+We also used Docker in our development process along with these software self-adaptation
+techniques. Using Docker, we can deploy our applications more quickly by creating isolated
+containers. This allows us to replicate a production-like environment, ensuring that our software
+runs smoothly and without any problems in production environment. Our deployment process is
+simplified and errors and inconsistencies between development and production environments are
+reduced when we use Docker.
+To enhance our development process, we have integrated Jira with our GitHub repository.
+Through Jira, developers can link their GitHub repository with Jira, enabling them to create task
+tickets for their work and make the development process visible to everyone. In addition, Jira
+generates automatic branch names for each ticket, which makes it easier for developers to track
+progress and complete specific tasks. The integration of Jira with our GitHub repository allows
+us to improve communication and collaboration within the team, making the development
+process more efficient and transparent.
+In conclusion, we have creatively adapted software self-adaptation techniques in our application
+to improve the appointment scheduling process and ensure the overall quality, security, and
+stability of our software. By integrating tools such as Nuclei and semantic commits into our
+CI/CD pipeline, and utilizing Docker and Jira in our development process, we have implemented
+effective strategies to optimize our software development process and deliver a high-quality and
+secure application to our clients in the client-facing service industry.
