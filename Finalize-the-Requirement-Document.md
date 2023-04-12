@@ -373,11 +373,11 @@ On April 04 2023, we have received 4 changes from the clients and they were as f
   
 The changes received from our clients were discussed by our team and came to the following conclusion.
 
-1. Our team believed that the first change of cleaning the interface did not need to be changed since it seemed to us that the interface was as clean as possible. This change was feasible but because of the opinion and experience of using other medical software help us conclude that implementing this change was not essential.  
+1. This change was feasible and makes for a better user experience, so our team implemented the requested change.
 
-2. In addition, the second change request by our clients was disregarded because after discussion with the team, it was concluded that in most softwares the sidebar is never visible since it makes the interface more cluttered.  
+2. In addition, the second change request by our clients was implemented but instead of making the sidebar always visible, the sidebar links were added to the top navigation bar. This accomplishes the same purpose, but is implemented in a way that is slightly different than what the client originally asked. 
 
-3. Furthermore, the change requested to make the schedule editable was very essential to our application but we were not able to perform this change within the given timeframe so it seemed that it was not a feasible change given the timeframe and tough exam schedules for all the teammates.  
+3. Furthermore, the change requested to make the schedule editable was very essential to our application, so we implemented the change.  
 
 4. Our team was able to fix the bug mentioned by our clients where the navigation for the medical history page from the home page was not working. This bug was fixed since it was feasible and essential.<br><br>  
 
