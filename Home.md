@@ -43,5 +43,5 @@
 - [ ] [20% to 30% Changes Given to Developers](https://github.com/harshpatel010202/harshpatel010202.github.io/blob/main/Recommended_Changes_from_Group_9%20(1).pdf)
 - [ ] [Changes Received from Our Clients](https://github.com/harshpatel010202/harshpatel010202.github.io/blob/main/Request_for_Changes_Document%20(2).pdf)
 - [ ] [Finalize the Requirement Document](https://github.com/harshpatel010202/harshpatel010202.github.io/wiki/Finalize-the-Requirement-Document)
-- [ ] [Architecture (Mental-Model) 3.0](https://github.com/harshpatel010202/harshpatel010202.github.io/wiki/Architecture-Mental-Model-3.0)
+- [ ] [Architecture (Mental-Model) 3.0](https://github.com/harshpatel010202/harshpatel010202.github.io/wiki/Architecture-(Mental-Model)-3.0)
 - [ ] [Software Self Adaptation 2.0](https://github.com/harshpatel010202/harshpatel010202.github.io/wiki/Software-Self-Adaptation-2.0)
