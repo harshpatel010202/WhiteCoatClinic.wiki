@@ -380,6 +380,7 @@ The changes received from our clients were discussed by our team and came to the
 3. Furthermore, the change requested to make the schedule editable was very essential to our application but we were not able to perform this change within the given timeframe so it seemed that it was not a feasible change given the timeframe and tough exam schedules for all the teammates.  
 
 4. Our team was able to fix the bug mentioned by our clients where the navigation for the medical history page from the home page was not working. This bug was fixed since it was feasible and essential.<br><br>  
-**Appendix: Issues List**<br><br>
+
+## Appendix: Issues List (Updated)
 The following is a list of pending issues that have not yet been resolved:<br>
 - Must work later on the third change requested by our clients where they asked us to make the schedule editable.
